@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" role="img" aria-label="Second brain health: 85 out of 100">
+<style>text{font-family:Georgia,'Times New Roman',serif;fill:#1f3a2d}.s{font-size:18px}</style>
+<rect width="720" height="340" rx="14" fill="#eef2ec"/>
+<circle cx="145" cy="160" r="78" fill="none" stroke="#d5ddd3" stroke-width="14"/>
+<circle cx="145" cy="160" r="78" fill="none" stroke="#d9402b" stroke-width="14" stroke-dasharray="416.6 490.1" transform="rotate(-90 145 160)"/>
+<text x="145" y="177" text-anchor="middle" font-size="50">85</text>
+<text x="145" y="284" text-anchor="middle" font-size="20">darwin</text>
+<text x="145" y="308" text-anchor="middle" font-size="15">8 notes</text>
+<text x="290" y="48" font-size="22">Second brain health</text>
+<text x="290" y="92" class="s">Inbox processed</text><text x="680" y="92" class="s" text-anchor="end">100%</text><rect x="460" y="82" width="130" height="8" rx="4" fill="#d5ddd3"/><rect x="460" y="82" width="130" height="8" rx="4" fill="#1f3a2d"/><text x="290" y="130" class="s">Notes connected</text><text x="680" y="130" class="s" text-anchor="end">100%</text><rect x="460" y="120" width="130" height="8" rx="4" fill="#d5ddd3"/><rect x="460" y="120" width="130" height="8" rx="4" fill="#1f3a2d"/><text x="290" y="168" class="s">Links that work</text><text x="680" y="168" class="s" text-anchor="end">100%</text><rect x="460" y="158" width="130" height="8" rx="4" fill="#d5ddd3"/><rect x="460" y="158" width="130" height="8" rx="4" fill="#1f3a2d"/><text x="290" y="206" class="s">Reviewed in time</text><text x="680" y="206" class="s" text-anchor="end">0%</text><rect x="460" y="196" width="130" height="8" rx="4" fill="#d5ddd3"/><rect x="460" y="196" width="0" height="8" rx="4" fill="#1f3a2d"/><text x="290" y="244" class="s">Sources named</text><text x="680" y="244" class="s" text-anchor="end">100%</text><rect x="460" y="234" width="130" height="8" rx="4" fill="#d5ddd3"/><rect x="460" y="234" width="130" height="8" rx="4" fill="#1f3a2d"/><text x="290" y="282" class="s">Conflicts settled</text><text x="680" y="282" class="s" text-anchor="end">100%</text><rect x="460" y="272" width="130" height="8" rx="4" fill="#d5ddd3"/><rect x="460" y="272" width="130" height="8" rx="4" fill="#1f3a2d"/>
+</svg>
